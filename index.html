@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para mi persona favorita</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(
+                135deg,
+                #ffe4ec,
+                #e8ddff,
+                #dff7f5,
+                #fff3d6
+            );
+            color: #5f5368;
+            min-height: 100vh;
+        }
+
+        header{
+            text-align: center;
+            padding: 50px 20px 30px;
+        }
+
+        header h1{
+            font-size: 42px;
+            color: #d46a92;
+            margin-bottom: 12px;
+        }
+
+        header p{
+            font-size: 20px;
+            color: #7b6d86;
+        }
+
+        main{
+            width: 90%;
+            max-width: 1050px;
+            margin: auto;
+            padding-bottom: 50px;
+        }
+
+        .presentacion{
+            background-color: rgba(255, 255, 255, 0.85);
+            border-radius: 30px;
+            padding: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            box-shadow: 0 12px 30px rgba(121, 92, 121, 0.18);
+        }
+
+        .imagen{
+            width: 330px;
+            max-width: 100%;
+            border-radius: 28px;
+            border: 8px solid #ffffff;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            transition: transform 0.4s;
+        }
+
+        .imagen:hover{
+            transform: scale(1.04) rotate(-2deg);
+        }
+
+        .mensaje-principal{
+            max-width: 480px;
+            text-align: center;
+        }
+
+        .mensaje-principal h2{
+            color: #ba78b5;
+            font-size: 30px;
+            margin-bottom: 18px;
+        }
+
+        .mensaje-principal p{
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .frases{
+            margin-top: 35px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .tarjeta{
+            padding: 28px;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(95, 83, 104, 0.14);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .tarjeta:hover{
+            transform: translateY(-7px);
+            box-shadow: 0 14px 28px rgba(95, 83, 104, 0.2);
+        }
+
+        .tarjeta h3{
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .tarjeta p{
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .rosa{
+            background-color: #ffdce8;
+            color: #9c5671;
+        }
+
+        .lila{
+            background-color: #eadfff;
+            color: #725b9e;
+        }
+
+        .celeste{
+            background-color: #dff5f7;
+            color: #4f8087;
+        }
+
+        .amarilla{
+            background-color: #fff1c9;
+            color: #96783f;
+        }
+
+        .verde{
+            background-color: #e1f4df;
+            color: #5e8459;
+        }
+
+        .durazno{
+            background-color: #ffe3d5;
+            color: #9d6650;
+        }
+
+        .final{
+            margin-top: 35px;
+            background-color: rgba(255, 255, 255, 0.9);
+            padding: 35px 25px;
+            border-radius: 28px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(95, 83, 104, 0.14);
+        }
+
+        .final h2{
+            color: #d46a92;
+            margin-bottom: 15px;
+            font-size: 30px;
+        }
+
+        .final p{
+            font-size: 19px;
+            line-height: 1.7;
+        }
+
+        .corazon{
+            display: inline-block;
+            font-size: 35px;
+            animation: latido 1.2s infinite;
+            margin-top: 15px;
+        }
+
+        @keyframes latido{
+            0%, 100%{
+                transform: scale(1);
+            }
+
+            50%{
+                transform: scale(1.25);
+            }
+        }
+
+        footer{
+            text-align: center;
+            padding: 25px;
+            color: #806f88;
+            font-size: 16px;
+        }
+
+        @media(max-width: 700px){
+
+            header h1{
+                font-size: 32px;
+            }
+
+            .presentacion{
+                padding: 25px 18px;
+            }
+
+            .frases{
+                grid-template-columns: 1fr;
+            }
+
+            .mensaje-principal h2{
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Para mi persona favorita 💗</h1>
+        <p>Un pequeño espacio para recordarte lo increíble que eres.</p>
+    </header>
+
+    <main>
+
+        <section class="presentacion">
+
+            <!-- Imagen descargada -->
+            <img
+                src="amor.png"
+                alt="MI BEBE 💕"
+                class="imagen"
+            >
+
+            <div class="mensaje-principal">
+                <h2>Creo mucho en ti</h2>
+
+                <p>
+                    Quiero que recuerdes que eres una persona maravillosa,
+                    fuerte y capaz de lograr todo lo que te propongas.
+                    Nunca dudes de lo valioso que eres para mí.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="frases">
+
+            <article class="tarjeta rosa">
+                <h3>🌸 Sigue adelante </h3>
+                <p>
+                    Cada pequeño paso que das te acerca un poco más
+                    a todos tus sueños en los cuales estare para apoyarte una y mi veces🥰 .
+                </p>
+            </article>
+
+            <article class="tarjeta lila">
+                <h3>✨ Confía en ti</h3>
+                <p>
+                    Tienes más talento, fuerza y capacidad de la que imaginas por que yo creo en ti y siempre seras el hombre que mas amo el que todo lo puede .
+                </p>
+            </article>
+
+            <article class="tarjeta celeste">
+                <h3>🦋 No te rindas</h3>
+                <p>
+                    Los momentos difíciles también forman parte
+                    de las historias más bonitas y juntos crearemos nuestra historia.
+                </p>
+            </article>
+
+            <article class="tarjeta amarilla">
+                <h3>🌟 Eres increíble</h3>
+                <p>
+                    Me siento muy orgullosa de ti y de todo
+                    lo que haces cada día🥺mi bebito que tambien es fuerte a la ves .
+                </p>
+            </article>
+
+            <article class="tarjeta verde">
+                <h3>🌿 Descansa también</h3>
+                <p>
+                    No tienes que resolverlo todo hoy.
+                    Está bien detenerte, respirar y continuar mañana aunque no todos los dias sean bueno confia en mi y siempre estare para ti , nunca estaras solo 🥺❤️.
+                </p>
+            </article>
+
+            <article class="tarjeta durazno">
+                <h3>💞 Estoy contigo</h3>
+                <p>
+                    En los días buenos y en los difíciles,
+                    siempre tendrás mi apoyo y mi cariño.
+                </p>
+            </article>
+
+        </section>
+
+        <section class="final">
+            <h2>Gracias por existir</h2>
+
+            <p>
+                Eres una de las personas más importantes de mi vida.
+                Espero que cada que estes triste la veas y  siempre te recuerde cuánto te amo 
+                y cuánto confío en ti por que eres todo para mi 😎🥺❤️.
+            </p>
+
+            <span class="corazon">💗</span>
+        </section>
+<audio id="musica" loop>
+    <source src="fondo.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+window.addEventListener("click", function () {
+    document.getElementById("musica").play();
+}, { once: true });
+</script>
+    </main>
+
+
+    <footer>
+        Hecho con mucho amor para ti 💕
+    </footer>
+
+</body>
+</html>
